@@ -1,0 +1,8 @@
+*
+!.gitignore
+!과제2/
+과제2/*
+!과제2/assignment2_pipeline.ipynb
+!과제3/
+과제3/*
+!과제3/assignment3_education_multi_objective.ipynb
